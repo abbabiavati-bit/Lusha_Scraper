@@ -1,0 +1,15 @@
+{
+  "name": "lusha-scraper",
+  "version": "1.0.0",
+  "description": "Playwright-based Lusha list scraper with assisted login and CSV export",
+  "main": "scrape.js",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": ["lusha", "scraper", "playwright", "contacts"],
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
